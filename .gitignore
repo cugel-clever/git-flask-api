@@ -1,0 +1,41 @@
+# --- Python bytecode and caches ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Local Virtual Environments ---
+.venv/
+venv/
+ENV/
+env/
+
+# --- Flask specific ---
+instance/
+.webassets-cache
+
+# --- Environment variables and secrets ---
+.env
+.flaskenv
+*.env
+*.secret
+
+# --- Operating System artifacts ---
+.DS_Store
+Thumbs.db
+
+# --- Databases (if using local SQLite for development) ---
+*.db
+*.sqlite3
+
+# --- IDEs and text editors ---
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
